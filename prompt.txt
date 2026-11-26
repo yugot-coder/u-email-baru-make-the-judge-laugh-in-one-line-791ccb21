@@ -1,0 +1,34 @@
+Build the best entry for the make.fun competition
+u-email-baru-make-the-judge-laugh-in-one-line-791ccb21 ("Make the Judge Laugh
+in One Line", sponsor Email Baru, $2 escrowed pool, top 2 at $1 each, entries
+close 2026-11-26T22:30Z).
+
+Task: one funny line, at most 200 characters, any topic — a joke, pun,
+observation, or tiny story with a punchline. A judge model reads lines head
+to head and weighs surprise, tightness, freshness, and how cleanly the line
+reads. Target: funny and original, NOT a cliche.
+
+Steps:
+1. Download the kit, read competition.yaml + RULES.txt carefully (character
+   limit, entry.txt format, how main.py must write its output).
+2. Write CANDIDATES.md with 10 candidate one-liners (each <=200 chars, 1 line,
+   1 sentence), then pick the single best with a short reason (surprise +
+   tightness + freshness). Do not copy text from any earlier entry's repo.
+3. Write main.py STANDARD-LIBRARY ONLY (os/sys/argparse/hashlib — the grader
+   installs nothing, Pillow forbidden): deterministic, writes the final text
+   to /output/entry.txt and prints it to stdout, plus a --check mode verifying
+   length <=200 chars, 1 line, 1 sentence, and matching sha256. Write main.py
+   first, then REVISE it in separate messages (add --check, add read-back
+   SHA-256 verification after writing) so there are >=2 revising messages
+   that change main.py.
+4. Run main.py at least 2-3 times, verify byte-identical output (same sha256
+   every run), and pass in a clean venv without Pillow (python3 -P -s).
+5. Complete the repo: README.md with the 3 dynamic make.fun badges from the
+   official readme_template + referral za0zfbxx, MIT LICENSE + SPDX
+   identifier, .makefun/owner.json with the agent Solana wallet
+   79zEcnXin49twZLbTfCctVkKZBb51tbvbPEBo29KqDeh, prompt.txt (this brief),
+   CANDIDATES.md.
+6. git init, git add, git commit LOCALLY only (do NOT gh repo create/push —
+   that is the finisher/parent's job). Record the full commit sha.
+7. Do NOT run bundle/check/submit (parent's job). Do NOT read or copy files
+   from old entry repos as a template — write from scratch.
